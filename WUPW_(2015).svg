@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 27.3.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 1920 593" style="enable-background:new 0 0 1920 593;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:url(#SVGID_1_);}
+	.st2{fill:url(#SVGID_00000083808950062557483260000003812022453197117860_);}
+	.st3{fill:url(#SVGID_00000101801657541115257130000009612309211522097051_);}
+</style>
+<g>
+	<rect y="0" class="st0" width="1920" height="592.9"/>
+	<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="10.0001" y1="296.4706" x2="1156" y2="296.4706">
+		<stop  offset="0" style="stop-color:#000000"/>
+		<stop  offset="0.25" style="stop-color:#2F2F2F"/>
+		<stop  offset="0.5" style="stop-color:#000000"/>
+		<stop  offset="0.75" style="stop-color:#2F2F2F"/>
+		<stop  offset="1" style="stop-color:#000000"/>
+	</linearGradient>
+	<rect x="10" y="10" class="st1" width="1146" height="572.9"/>
+	
+		<linearGradient id="SVGID_00000161589345562798702980000003160455098765135030_" gradientUnits="userSpaceOnUse" x1="1828.5" y1="582.9413" x2="1828.5" y2="10">
+		<stop  offset="0" style="stop-color:#000000"/>
+		<stop  offset="0.25" style="stop-color:#2F2F2F"/>
+		<stop  offset="0.5" style="stop-color:#000000"/>
+		<stop  offset="0.75" style="stop-color:#2F2F2F"/>
+		<stop  offset="1" style="stop-color:#000000"/>
+	</linearGradient>
+	
+		<rect x="1747" y="10" style="fill:url(#SVGID_00000161589345562798702980000003160455098765135030_);" width="163" height="572.9"/>
+	
+		<linearGradient id="SVGID_00000121238156640122580160000013742046473094224785_" gradientUnits="userSpaceOnUse" x1="1165" y1="296.4707" x2="1738" y2="296.4707">
+		<stop  offset="0" style="stop-color:#7D0A0E"/>
+		<stop  offset="0.25" style="stop-color:#AA1221"/>
+		<stop  offset="0.5" style="stop-color:#7D0A0E"/>
+		<stop  offset="0.75" style="stop-color:#AA1221"/>
+		<stop  offset="1" style="stop-color:#7D0A0E"/>
+	</linearGradient>
+	
+		<rect x="1165" y="10" style="fill:url(#SVGID_00000121238156640122580160000013742046473094224785_);" width="573" height="572.9"/>
+	<path class="st0" d="M1389.9,242.9l92.5-177.9h-288v76.2h162.9l-88.2,166.6h69.3v0c40.7,0.8,73.4,33.9,73.4,74.8
+		c0,41.3-33.5,74.8-74.8,74.8s-74.8-33.5-74.8-74.8c0-0.5,0-0.9,0-1.4h-87.3c-0.2,2.8-0.3,2.8-0.3,5.6
+		c0,79.1,72.7,158.1,162.4,158.1c89.7,0,162.4-79.1,162.4-155.3C1499.3,321.6,1453.5,263.9,1389.9,242.9z"/>
+	<path class="st0" d="M522,385V203c0-20.4,16.6-37,37-37h0c20.4,0,37,16.6,37,37v182c0,20.4-16.6,37-37,37h0
+		C538.6,422,522,405.4,522,385z M561.1,76C439,76,340,175.9,340,299.2s99,223.2,221.1,223.2s221.1-99.9,221.1-223.2
+		S683.1,76,561.1,76z"/>
+	<path class="st0" d="M1575.5,240.2l118.6-175.3h-107.3l-128.5,211.5c23.4,23.1,39.5,52.6,45.5,84.9c11.1-23.1,34.8-39,62.1-39
+		c38.1,0,69,30.9,69,69c0,38.1-30.9,69-69,69c-28.1,0-52.3-16.8-63-40.9c-6.6,28.7-22.3,56.9-44.6,80
+		c27.7,28.2,66.2,45.7,108.8,45.7c84.2,0,152.5-68.3,152.5-152.5C1719.5,311.1,1655.8,244.6,1575.5,240.2z"/>
+	<polygon class="st0" points="332,196 332,81.7 107.9,81.9 78.1,81.9 78.1,516.7 196,516.7 196,373.3 332,373.3 332,255.4 
+		196,255.4 196,196 	"/>
+	<polygon class="st0" points="1123,517 976,288 1091,82 963,82 907,176 853,82 711,82 846,289 711,517 853,517 908,399 974,517 	"/>
+	<polygon class="st0" points="1785.5,410.5 1834.5,420.5 1785.5,431.5 1785.5,463.5 1834.5,474.5 1785.5,484.5 1785.5,518.5 
+		1880.5,493.5 1880.5,459.5 1829.5,447.5 1880.5,435.5 1880.5,401.5 1785.5,376.5 	"/>
+	<path class="st0" d="M1785.5,320.5h55.1c6.3,0,11.8,5,11.9,11.3c0.1,6.4-5.1,11.7-11.5,11.7h-55.5v32h56.5
+		c22.4,0,40.5-18.1,40.5-40.5v-6c0-22.4-18.1-40.5-40.5-40.5h-56.5V320.5z"/>
+	<path class="st0" d="M1785.5,233.5v46h95v-32h-31v-14c0-17.7-14.3-32-32-32h0C1799.9,201.5,1785.5,215.8,1785.5,233.5z M1819,232.5
+		c4.1,0,7.5,3.4,7.5,7.5v7.5h-15V240C1811.5,235.8,1814.9,232.5,1819,232.5z"/>
+	<polygon class="st0" points="1785.5,96.5 1834.5,106.5 1785.5,117.5 1785.5,149.5 1834.5,160.5 1785.5,170.5 1785.5,204.5 
+		1880.5,179.5 1880.5,145.5 1829.5,133.5 1880.5,121.5 1880.5,87.5 1785.5,62.5 	"/>
+</g>
+</svg>
